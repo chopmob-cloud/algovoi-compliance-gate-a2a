@@ -178,3 +178,12 @@ only; verification and on-chain settlement stay in the commercial rail and are o
 ## License
 
 Apache-2.0. See [LICENSE](./LICENSE) and [NOTICE](./NOTICE).
+
+## Related
+
+<!-- related:begin -->
+- [`AlgoVoi-A2A-Task`](https://github.com/chopmob-cloud/AlgoVoi-A2A-Task): content-addressed refs for A2A task delegations
+- [`algovoi-receipt-verifier`](https://github.com/chopmob-cloud/algovoi-receipt-verifier): the JWS compliance receipt verifier
+- [`algovoi-rfc9421-a2a`](https://github.com/chopmob-cloud/algovoi-rfc9421-a2a): A2A per-message signing over the RFC 9421 signer and verifier
+- [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate): the JCS (RFC 8785) canonicalisation substrate underneath
+<!-- related:end -->
