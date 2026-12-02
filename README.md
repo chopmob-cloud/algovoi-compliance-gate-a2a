@@ -183,9 +183,9 @@ Apache-2.0. See [LICENSE](./LICENSE) and [NOTICE](./NOTICE).
 
 <!-- related:begin -->
 
+
 Part of the AlgoVoi **agents** category — [browse the agents category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Aagents).
 
-- [`algovoi-keystone`](https://github.com/chopmob-cloud/algovoi-keystone): the Keystone L2 SDK for building, governing and auditing agent decisions
 - [`algovoi-receipt-verifier`](https://github.com/chopmob-cloud/algovoi-receipt-verifier): the JWS compliance receipt verifier
 - [`algovoi-rfc9421-a2a`](https://github.com/chopmob-cloud/algovoi-rfc9421-a2a): A2A per-message signing over the RFC 9421 signer and verifier
 - [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate): the JCS (RFC 8785) canonicalisation substrate underneath
@@ -193,4 +193,6 @@ Part of the AlgoVoi **agents** category — [browse the agents category](https:/
 - [`AlgoVoi-A2A-Card`](https://github.com/chopmob-cloud/AlgoVoi-A2A-Card): card_ref: a deterministic, content-addressed reference to an A2A AgentCard
 - [`algovoi-a2a-glink`](https://github.com/chopmob-cloud/algovoi-a2a-glink): AlgoVoi gibberlink + A2A reference
 - [`AlgoVoi-MCP-Server`](https://github.com/chopmob-cloud/AlgoVoi-MCP-Server): MCP server exposing AlgoVoi payment tools to Claude Desktop, Claude Code, Cursor and Windsurf — npm + PyPI
+
+_Foundation: [`algovoi-keystone`](https://github.com/chopmob-cloud/algovoi-keystone) (Keystone L2 SDK), [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate) (JCS substrate)._
 <!-- related:end -->
