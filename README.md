@@ -182,10 +182,9 @@ Apache-2.0. See [LICENSE](./LICENSE) and [NOTICE](./NOTICE).
 ## Related
 
 <!-- related:begin -->
-
-
 Part of the AlgoVoi **agents** category — [browse the agents category](https://github.com/chopmob-cloud?tab=repositories&q=topic%3Aagents).
 
+- [`AlgoVoi-A2A-Task`](https://github.com/chopmob-cloud/AlgoVoi-A2A-Task): content-addressed refs for A2A task delegations
 - [`algovoi-receipt-verifier`](https://github.com/chopmob-cloud/algovoi-receipt-verifier): the JWS compliance receipt verifier
 - [`algovoi-rfc9421-a2a`](https://github.com/chopmob-cloud/algovoi-rfc9421-a2a): A2A per-message signing over the RFC 9421 signer and verifier
 - [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate): the JCS (RFC 8785) canonicalisation substrate underneath
